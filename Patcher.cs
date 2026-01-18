@@ -40,12 +40,6 @@ namespace TheyAreManyColors
 			for (int l = 0; l < __instance.effectColors.Count; l++)
 				__instance.effectColors[l] = Color.Lerp(_start.GetEffectColor(l), _end.GetEffectColor(l), _val);
 
-			//Plugin.Logger.LogInfo(GameManager.inst.LiveTheme.objectColors.Count);
-			//foreach(var i in DataManager.inst.CustomBeatmapThemes)
-            //{
-				//Plugin.Logger.LogInfo(i.name + " - " +i.objectColors.Count);
-			//}
-
 			return false;
 		}
 
@@ -70,7 +64,6 @@ namespace TheyAreManyColors
                 beatmapTheme.objectColors.Add(i);
 
             if (beatmapTheme.objectColors.Count < Plugin.MAX_COUNT)
-                //for (int i = 0; i < Plugin.MAX_COUNT - beatmapTheme.objectColors.Count; i++)
                 while (beatmapTheme.objectColors.Count < Plugin.MAX_COUNT)
                     beatmapTheme.objectColors.Add(LSColors.pink500);
 
